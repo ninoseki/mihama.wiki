@@ -5,8 +5,8 @@ Mihama comes with the CLI to manage OSV data.
 **get**
 
 ```bash
-$ python -m app.cli get --help
-Usage: python -m app.cli get [OPTIONS] ID
+$ python -m mihama.cli get --help
+Usage: python -m mihama.cli get [OPTIONS] ID
 
   Get OSV vulnerability by ID
 
@@ -20,8 +20,8 @@ Options:
 **delete**
 
 ```bash
-$ python -m app.cli delete --help
-Usage: python -m app.cli delete [OPTIONS] ID
+$ python -m mihama.cli delete --help
+Usage: python -m mihama.cli delete [OPTIONS] ID
 
   Delete OSV vulnerability by ID
 
@@ -38,8 +38,8 @@ Options:
 **update**
 
 ```bash
-$ python -m app.cli update --help
-Usage: python -m app.cli update [OPTIONS]
+$ python -m mihama.cli update --help
+Usage: python -m mihama.cli update [OPTIONS]
 
   Update OSV vulnerabilities
 
@@ -55,8 +55,8 @@ Options:
 **cleanup**
 
 ```bash
-$ python -m app.cli cleanup --help
-Usage: python -m app.cli cleanup [OPTIONS]
+$ python -m mihama.cli cleanup --help
+Usage: python -m mihama.cli cleanup [OPTIONS]
 
   Remove all OSV vulnerabilities
 
