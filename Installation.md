@@ -5,11 +5,8 @@ $ git clone https://github.com/ninoseki/mihama
 $ cd mihama
 
 $ cp .env.sample .env
-$ cat .env
-REDIS_PORT=6379
-PORT=8000
 
-# change REDIS_PORT, PORT if you want
+# change REDIS_PORT, REDIS_INSIGHT_PORT and PORT if you want
 $ vim .env
 
 $ docker compose up -d
