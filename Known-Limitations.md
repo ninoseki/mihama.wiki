@@ -1,1 +1,0 @@
-- Query by commit hash is not supported yet
