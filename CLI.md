@@ -2,7 +2,7 @@
 
 Mihama comes with the CLI to manage OSV data.
 
-**get**
+## Get
 
 ```bash
 $ python -m mihama.cli get --help
@@ -17,7 +17,7 @@ Options:
   --help  Show this message and exit.
 ```
 
-**delete**
+## Delete
 
 ```bash
 $ python -m mihama.cli delete --help
@@ -35,7 +35,7 @@ Options:
   --help                          Show this message and exit.
 ```
 
-**update**
+## Update
 
 ```bash
 $ python -m mihama.cli update --help
@@ -51,19 +51,3 @@ Options:
                                 same ID  [default: overwrite]
   --help                        Show this message and exit.
 ```
-
-**cleanup**
-
-```bash
-$ python -m mihama.cli cleanup --help
-Usage: python -m mihama.cli cleanup [OPTIONS]
-
-  Remove all OSV vulnerabilities
-
-Options:
-  --force-delete / --no-force-delete
-                                  Whether to delete vulnerabilities without
-                                  confirmation  [default: no-force-delete]
-  --help                          Show this message and exit.
-```
-
