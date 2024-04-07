@@ -1,11 +1,8 @@
-## Overview
-
 ## Requirements
 
 - Elasticsearch v8
-- Python 3.11
-- Elasticsearch v8
 - Redis v7
+- Python 3.11
 
 ## Installation
 
